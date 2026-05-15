@@ -1,0 +1,10 @@
+com\sistemaacademicoues\model\personas\Estudiante.class
+com\sistemaacademicoues\model\proyectos\Proyecto.class
+com\sistemaacademicoues\model\personas\Persona.class
+com\sistemaacademicoues\model\proyectos\ProyectoImpactado.class
+com\sistemaacademicoues\model\proyectos\ProyectoDecorator.class
+com\sistemaacademicoues\model\academico\Curso.class
+com\sistemaacademicoues\app\Main.class
+com\sistemaacademicoues\model\personas\Profesor.class
+com\sistemaacademicoues\model\proyectos\ProyectoBase.class
+com\sistemaacademicoues\service\ProyectoService.class
